@@ -1,0 +1,10 @@
+Python Log Analysis Report
+==========================
+
+Version: 1.0
+Date: 2026-01-12 06:34:44
+Log File: auth.log
+Threshold: 2
+
+[ Suspicious IPs ]
+192.168.1.10 -> 3 failed attempts
